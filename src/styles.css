@@ -311,7 +311,7 @@ p {
 
 /* Sections */
 .section {
-  --section-pad: clamp(72px, 10vw, 120px);
+  --section-pad: clamp(48px, 6vw, 72px);
   padding: var(--section-pad) 0;
   /* When a nav link jumps here, skip most of the top padding so the heading
      lands just under the fixed header instead of after a big gap. */
@@ -326,7 +326,7 @@ p {
 }
 .section__head {
   max-width: 640px;
-  margin-bottom: 48px;
+  margin-bottom: 32px;
 }
 .section__head p:last-child {
   color: var(--muted);
