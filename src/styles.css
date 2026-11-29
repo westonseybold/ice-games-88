@@ -454,32 +454,25 @@ p {
   gap: 64px;
   align-items: center;
 }
-.about p {
+.about p:not(.eyebrow) {
   color: var(--muted);
   font-size: 1.08rem;
   max-width: 40rem;
 }
-.about__badge {
-  aspect-ratio: 1;
-  border-radius: 50%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  color: #fff;
-  background: radial-gradient(circle at 30% 25%, var(--ice-500), var(--navy-900) 70%);
-  box-shadow: var(--shadow), inset 0 0 0 10px rgba(255, 255, 255, 0.08);
-  font-family: var(--font-head);
-  letter-spacing: 0.14em;
+.about__photo {
+  margin: 0;
 }
-.about__badge strong {
-  font-size: 6rem;
-  line-height: 1;
-  letter-spacing: 0;
+.about__photo img {
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
 }
-.about__badge span {
-  font-size: 0.9rem;
-  opacity: 0.8;
+.about__photo figcaption {
+  margin-top: 10px;
+  font-size: 0.85rem;
+  color: var(--muted);
+  text-align: center;
 }
 .chips {
   list-style: none;
@@ -502,12 +495,9 @@ p {
     grid-template-columns: 1fr;
     gap: 36px;
   }
-  .about__badge {
-    width: 200px;
+  .about__photo {
+    max-width: 320px;
     order: 2;
-  }
-  .about__badge strong {
-    font-size: 4.2rem;
   }
 }
 

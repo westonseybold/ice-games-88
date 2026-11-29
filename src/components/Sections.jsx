@@ -94,11 +94,10 @@ export function About() {
   return (
     <section className="section" id="about">
       <div className="container about">
-        <div className="about__badge" aria-hidden="true">
-          <span>EST.</span>
-          <strong>88</strong>
-          <span>Marion, IN</span>
-        </div>
+        <figure className="about__photo">
+          <img src={about.photo.src} alt={about.photo.alt} width="296" height="371" loading="lazy" />
+          <figcaption>{about.photo.caption}</figcaption>
+        </figure>
         <div>
           <p className="eyebrow">About us</p>
           <h2>{about.title}</h2>
