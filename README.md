@@ -46,6 +46,10 @@ The form has no backend. Submitting it opens the visitor's email app with a mess
    - Production branch: `main`
 4. Click **Save and Deploy**. The site goes live at `https://<project-name>.pages.dev`, and every push to `main` redeploys it. Pull requests get their own preview URLs.
 
+### If you connected it as a Worker instead
+
+Cloudflare now often creates a **Worker** (Workers Builds) when you connect a Git repo. That works too: `wrangler.jsonc` in this repo tells it to serve the built `dist/` folder as a static site. Keep the build command `npm run build` and the deploy command `npx wrangler deploy`. Custom domains are added under the Worker's **Settings → Domains & Routes**.
+
 ## Connecting your GoDaddy domain
 
 You have two options. Option A is simpler and is what Cloudflare recommends.
