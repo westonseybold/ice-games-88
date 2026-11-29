@@ -22,7 +22,7 @@ export const nav = [
 export const hero = {
   eyebrow: 'Portable real-ice rinks',
   title: 'Bring real ice to your town.',
-  text: 'Custom rink layouts in any size for cities, parks, adventure venues, and corporate events.',
+  text: 'Custom rink layouts in any size for cities, parks, and adventure venues.',
   cta: { label: 'Plan your rink', href: '#quote' },
   secondary: { label: 'See our rinks', href: '#rinks' },
   image: '/images/sky-lake.webp',
@@ -39,7 +39,7 @@ export const stats = [
 export const services = {
   title: 'From site plan to opening day.',
   intro:
-    'We specialize in portable ice rinks for corporate events, and we also build for cities, parks, and adventure venues.',
+    'We specialize in portable real-ice rinks for cities, parks, and adventure venues.',
   items: [
     {
       icon: 'plan',
@@ -93,10 +93,10 @@ export const about = {
   title: 'Family-run for over 15 years',
   text: [
     'Ice Games 88 was founded by Wayne Seybold, a 1988 U.S. Olympic pairs figure skater and former mayor of Marion, Indiana.',
-    'Today the family builds real-ice rinks for communities and corporate events, bringing the same love of the ice to every town we work with.',
+    'Today the family builds real-ice rinks for communities, bringing the same love of the ice to every town we work with.',
   ],
   // PLACEHOLDER: short highlights, confirm or edit.
-  highlights: ['1988 U.S. Olympic pairs skater', 'Based in Marion, Indiana', 'Communities and corporate events'],
+  highlights: ['1988 U.S. Olympic pairs skater', 'Based in Marion, Indiana', 'Cities, parks, and adventure venues'],
 };
 
 export const quote = {
