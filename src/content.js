@@ -98,5 +98,5 @@ export const about = {
 
 export const quote = {
   title: 'Get a quote for your rink.',
-  text: 'Tell us where you plan to skate, when you want to open, and how much space you have. We will follow up with a plan and pricing.',
+  text: 'Tell us where you plan to skate and how much space you have. We will follow up with a plan and pricing.',
 };

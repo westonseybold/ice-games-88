@@ -543,29 +543,29 @@ p {
   background: #fff;
   color: var(--text);
   border-radius: var(--radius);
-  padding: clamp(22px, 4vw, 36px);
+  padding: clamp(18px, 3vw, 26px);
   display: grid;
-  gap: 16px;
+  gap: 10px;
   box-shadow: 0 30px 60px -30px rgba(0, 0, 0, 0.6);
 }
 .form__row {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 16px;
+  gap: 12px;
 }
 .form label {
   display: grid;
-  gap: 6px;
+  gap: 4px;
   font-weight: 600;
-  font-size: 0.9rem;
+  font-size: 0.85rem;
 }
 .form input,
 .form textarea {
   font: inherit;
   font-weight: 400;
   width: 100%;
-  padding: 12px 14px;
-  border-radius: 10px;
+  padding: 9px 12px;
+  border-radius: 8px;
   border: 1.5px solid #d4e2ee;
   background: var(--ice-50);
   color: var(--text);
@@ -576,6 +576,14 @@ p {
   border-color: var(--ice-500);
   box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.25);
   background: #fff;
+}
+.form textarea {
+  resize: vertical;
+  min-height: 72px;
+}
+.form .btn {
+  padding: 12px 22px;
+  margin-top: 4px;
 }
 .form__note {
   margin: 0;
@@ -589,7 +597,7 @@ p {
     gap: 40px;
   }
 }
-@media (max-width: 520px) {
+@media (max-width: 359px) {
   .form__row {
     grid-template-columns: 1fr;
   }

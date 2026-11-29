@@ -120,11 +120,12 @@ export function About() {
 // Pages Function, etc.) if you want submissions without an email client.
 export function Quote() {
   const [form, setForm] = useState({
-    name: '',
+    firstName: '',
+    lastName: '',
     email: '',
     phone: '',
-    location: '',
-    date: '',
+    city: '',
+    state: '',
     space: '',
     message: '',
   });
@@ -132,17 +133,18 @@ export function Quote() {
 
   const submit = (e) => {
     e.preventDefault();
+    const name = `${form.firstName} ${form.lastName}`.trim();
     const body = [
-      `Name: ${form.name}`,
+      `Name: ${name}`,
       `Email: ${form.email}`,
       `Phone: ${form.phone}`,
-      `Where will you skate: ${form.location}`,
-      `Target opening date: ${form.date}`,
-      `Available space: ${form.space}`,
+      `Location: ${form.city}, ${form.state}`,
+      `Space details: ${form.space}`,
       '',
+      'Additional information:',
       form.message,
     ].join('\n');
-    const subject = `Rink quote request from ${form.name || 'website'}`;
+    const subject = `Rink quote request from ${name || 'website'}`;
     window.location.href = `mailto:${company.email}?subject=${encodeURIComponent(
       subject
     )}&body=${encodeURIComponent(body)}`;
@@ -174,46 +176,45 @@ export function Quote() {
         <form className="form" onSubmit={submit}>
           <div className="form__row">
             <label>
-              Name
-              <input required value={form.name} onChange={set('name')} autoComplete="name" />
+              First name
+              <input required value={form.firstName} onChange={set('firstName')} autoComplete="given-name" />
             </label>
             <label>
-              Email
-              <input
-                required
-                type="email"
-                value={form.email}
-                onChange={set('email')}
-                autoComplete="email"
-              />
+              Last name
+              <input required value={form.lastName} onChange={set('lastName')} autoComplete="family-name" />
             </label>
           </div>
           <div className="form__row">
             <label>
+              Email
+              <input required type="email" value={form.email} onChange={set('email')} autoComplete="email" />
+            </label>
+            <label>
               Phone
               <input type="tel" value={form.phone} onChange={set('phone')} autoComplete="tel" />
             </label>
+          </div>
+          <div className="form__row">
             <label>
-              Target opening date
-              <input type="date" value={form.date} onChange={set('date')} />
+              City
+              <input required value={form.city} onChange={set('city')} autoComplete="address-level2" />
+            </label>
+            <label>
+              State
+              <input required value={form.state} onChange={set('state')} autoComplete="address-level1" />
             </label>
           </div>
           <label>
-            Where do you plan to skate?
+            Space details
             <input
-              required
-              placeholder="City, park, venue, or event"
-              value={form.location}
-              onChange={set('location')}
+              placeholder="Size of the area, surface, indoor or outdoor"
+              value={form.space}
+              onChange={set('space')}
             />
           </label>
           <label>
-            How much space do you have?
-            <input placeholder="e.g. 60 ft x 100 ft" value={form.space} onChange={set('space')} />
-          </label>
-          <label>
-            Anything else?
-            <textarea rows="4" value={form.message} onChange={set('message')} />
+            Additional information
+            <textarea rows="3" value={form.message} onChange={set('message')} />
           </label>
           <button type="submit" className="btn btn--primary btn--block">
             Send quote request
