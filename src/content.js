@@ -48,7 +48,7 @@ export const services = {
     {
       icon: 'calendar',
       title: 'Rental or lease-to-own',
-      text: 'Rent a rink for a single season or event, or choose a multi-year lease-to-own plan for a rink you bring back every winter.',
+      text: 'Rent a rink for a single season, or choose a multi-year lease-to-own plan for a rink you bring back every winter.',
     },
   ],
 };
