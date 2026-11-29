@@ -504,9 +504,9 @@ p {
 /* Quote */
 .quote {
   display: grid;
-  grid-template-columns: 1fr 1.1fr;
+  grid-template-columns: 1fr 1.25fr;
   gap: 56px;
-  align-items: start;
+  align-items: center;
 }
 .quote .eyebrow {
   color: var(--ice-400);
@@ -595,7 +595,7 @@ p {
 }
 .form textarea {
   resize: vertical;
-  min-height: 72px;
+  min-height: 84px;
 }
 .form .btn {
   padding: 12px 22px;
@@ -611,6 +611,11 @@ p {
   .quote {
     grid-template-columns: 1fr;
     gap: 40px;
+  }
+}
+@media (max-width: 520px) {
+  .form__row--notes {
+    grid-template-columns: 1fr;
   }
 }
 @media (max-width: 359px) {

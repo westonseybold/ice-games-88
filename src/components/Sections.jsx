@@ -224,21 +224,24 @@ export function Quote() {
               </select>
             </label>
           </div>
-          <label>
-            Space details
-            <input
-              required
-              placeholder="Size of the area, surface, indoor or outdoor"
-              value={form.space}
-              onChange={set('space')}
-            />
-          </label>
-          <label>
-            <span>
-              Additional information <span className="form__optional">(optional)</span>
-            </span>
-            <textarea rows="3" value={form.message} onChange={set('message')} />
-          </label>
+          <div className="form__row form__row--notes">
+            <label>
+              Space details
+              <textarea
+                required
+                rows="3"
+                placeholder="Size of the area, surface, indoor or outdoor"
+                value={form.space}
+                onChange={set('space')}
+              />
+            </label>
+            <label>
+              <span>
+                Additional info <span className="form__optional">(optional)</span>
+              </span>
+              <textarea rows="3" value={form.message} onChange={set('message')} />
+            </label>
+          </div>
           <button type="submit" className="btn btn--primary btn--block">
             Send quote request
           </button>

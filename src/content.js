@@ -85,7 +85,7 @@ export const about = {
   title: 'Family-run for over 15 years',
   text: [
     'Ice Games 88 was founded by Wayne Seybold, a 1988 U.S. Olympic pairs figure skater and former mayor of Marion, Indiana.',
-    'Today the family builds real-ice rinks for communities, bringing the same love of the ice to every town we work with.',
+    "Today Ice Games 88 is run by Wayne's son, John Seybold, who carries on the family tradition of building real-ice rinks and bringing the same love of the ice to every town we work with.",
   ],
   photo: {
     src: '/images/wayne-kim-1988.webp',
@@ -93,7 +93,7 @@ export const about = {
     caption: 'Wayne and Kim Seybold, 1988 Calgary Winter Olympics',
   },
   // PLACEHOLDER: short highlights, confirm or edit.
-  highlights: ['1988 U.S. Olympic pairs skater', 'Based in Marion, Indiana', 'Cities, parks, and private venues'],
+  highlights: ['1988 U.S. Olympic pairs skater', 'Based in Marion, Indiana'],
 };
 
 export const quote = {
