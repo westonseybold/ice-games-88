@@ -55,8 +55,6 @@ export const services = {
 
 export const gallery = {
   title: 'Indiana rink gallery',
-  intro:
-    'From an adventure park to a covered pavilion to a baseball stadium turned winter skating destination.',
   items: [
     {
       name: 'Sky Lake Adventures',

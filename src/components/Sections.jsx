@@ -40,7 +40,7 @@ export function Services() {
         <header className="section__head">
           <p className="eyebrow">Rink services</p>
           <h2>{services.title}</h2>
-          <p>{services.intro}</p>
+          <p className="section__intro">{services.intro}</p>
         </header>
         <div className="cards">
           {services.items.map((item, i) => (
@@ -66,7 +66,6 @@ export function Gallery() {
         <header className="section__head">
           <p className="eyebrow">Rink gallery</p>
           <h2>{gallery.title}</h2>
-          <p>{gallery.intro}</p>
         </header>
         <div className="gallery">
           {gallery.items.map((item) => (

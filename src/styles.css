@@ -328,7 +328,7 @@ p {
   max-width: 800px;
   margin-bottom: 32px;
 }
-.section__head p:last-child {
+.section__intro {
   color: var(--muted);
   font-size: 1.1rem;
 }
