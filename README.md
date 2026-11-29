@@ -25,7 +25,7 @@ Images live in `public/images/` (taken from the original example site): `logo.we
 
 ### Quote form
 
-The form has no backend. Submitting it opens the visitor's email app with a message to `contact@icegames88.com` already filled in. To receive submissions directly instead, swap in a form service such as Formspree or a Cloudflare Pages Function.
+The form has no backend. Submitting it opens the visitor's email app with a message to `johnwseybold@gmail.com` already filled in. To receive submissions directly instead, swap in a form service such as Formspree or a Cloudflare Pages Function.
 
 ## Deploying to Cloudflare Pages
 
