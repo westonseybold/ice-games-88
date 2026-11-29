@@ -677,3 +677,16 @@ p {
 .footer .brand__logo {
   height: 56px;
 }
+
+/* On phones the full-screen hero left a large empty band of night sky above
+   the text. Size it to its content and frame the lit rink instead. */
+@media (max-width: 640px) {
+  .hero {
+    min-height: auto;
+    padding-top: calc(var(--header-h) + 72px);
+    padding-bottom: 48px;
+  }
+  .hero__media img {
+    object-position: 60% 70%;
+  }
+}
