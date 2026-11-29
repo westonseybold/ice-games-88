@@ -33,7 +33,7 @@ export const hero = {
 export const services = {
   title: 'From site plan to opening day.',
   intro:
-    'We specialize in portable real-ice rinks for cities, parks, and adventure venues.',
+    'We specialize in portable real-ice rinks for cities, parks, and private venues.',
   items: [
     {
       icon: 'plan',
@@ -90,7 +90,7 @@ export const about = {
     'Today the family builds real-ice rinks for communities, bringing the same love of the ice to every town we work with.',
   ],
   // PLACEHOLDER: short highlights, confirm or edit.
-  highlights: ['1988 U.S. Olympic pairs skater', 'Based in Marion, Indiana', 'Cities, parks, and adventure venues'],
+  highlights: ['1988 U.S. Olympic pairs skater', 'Based in Marion, Indiana', 'Cities, parks, and private venues'],
 };
 
 export const quote = {
