@@ -1,0 +1,102 @@
+// All site copy and contact details live here so they are easy to edit.
+// Content is based on the example site Weston shared. Anything marked
+// PLACEHOLDER is a guess and should be confirmed before launch.
+
+export const company = {
+  name: 'Ice Games 88',
+  shortName: 'Ice Games',
+  legalName: 'Ice Games 88 LLC',
+  location: 'Marion, Indiana',
+  email: 'johnwseybold@gmail.com',
+  phone: '(765) 661-3495',
+  phoneHref: 'tel:+17656613495',
+};
+
+export const nav = [
+  { label: 'Rink services', href: '#services' },
+  { label: 'Rink gallery', href: '#rinks' },
+  { label: 'About', href: '#about' },
+  { label: 'Request a quote', href: '#quote', cta: true },
+];
+
+export const hero = {
+  eyebrow: 'Portable real-ice rinks',
+  title: 'Bring real ice to your town.',
+  text: 'Custom rink layouts in any size for any location.',
+  cta: { label: 'Plan your rink', href: '#quote' },
+  secondary: { label: 'See our rinks', href: '#rinks' },
+  image: '/images/sky-lake.webp',
+  imageAlt: 'Real-ice rink at Sky Lake Adventures at night, framed by warm string lights',
+  caption: 'Sky Lake Adventures · Sheridan, Indiana',
+};
+
+export const services = {
+  title: 'From site plan to opening day.',
+  intro:
+    'We specialize in portable real-ice rinks for cities, parks, and private venues.',
+  items: [
+    {
+      icon: 'plan',
+      title: 'Design for your venue',
+      text: 'Tell us about your space and your opening date. We plan the rink footprint and coordinate site access, power, and water.',
+    },
+    {
+      icon: 'ice',
+      title: 'Installation and ice-making',
+      text: 'We handle flooring, dasher boards, refrigeration, and the initial ice build, with rental skates, resurfacing equipment, and seasonal maintenance support available.',
+    },
+    {
+      icon: 'calendar',
+      title: 'Rental or lease-to-own',
+      text: 'Rent a rink for a single season, or choose a multi-year lease-to-own plan for a rink you bring back every winter.',
+    },
+  ],
+};
+
+export const gallery = {
+  title: 'Indiana rink gallery',
+  items: [
+    {
+      name: 'Sky Lake Adventures',
+      place: 'Sheridan, Indiana',
+      image: '/images/sky-lake.webp',
+      alt: 'Outdoor rink at Sky Lake Adventures lit by string lights at night',
+    },
+    {
+      name: 'Fire on Ice',
+      place: 'Portage, Indiana',
+      image: '/images/portage.webp',
+      alt: 'Covered pavilion rink at Fire on Ice in Portage',
+    },
+    {
+      name: 'The Frozen Sandlot',
+      place: 'Kokomo, Indiana',
+      image: '/images/kokomo.webp',
+      alt: 'Ice rink set up inside a baseball stadium in Kokomo',
+      credit: {
+        label: 'Photo: The Kokomo Post',
+        href: 'https://www.thekokomopost.com/articles/the-kokomo-post-picks-of-the-week-december-4th',
+      },
+    },
+  ],
+};
+
+export const about = {
+  title: 'Family-run for over 15 years',
+  text: [
+    'Ice Games 88 was founded by Wayne Seybold, a 1988 U.S. Olympic pairs figure skater and former mayor of Marion, Indiana.',
+    'Today the family builds real-ice rinks for communities, bringing the same love of the ice to every town we work with.',
+  ],
+  photo: {
+    src: '/images/wayne-kim-1988.webp',
+    alt: 'Wayne and Kim Seybold in Team USA jackets in front of the Olympic rings and an American flag',
+    caption: 'Wayne and Kim Seybold, 1988 Calgary Winter Olympics',
+  },
+  // PLACEHOLDER: short highlights, confirm or edit.
+  highlights: ['1988 U.S. Olympic pairs skater', 'Based in Marion, Indiana', 'Cities, parks, and private venues'],
+};
+
+export const quote = {
+  title: 'Get a quote for your rink.',
+  text: 'Tell us where you plan to skate and how much space you have. We will follow up with a plan and pricing.',
+};
