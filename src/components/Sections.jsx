@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import Icon from './Icon.jsx';
-import { about, company, gallery, hero, quote, services, stats } from '../content.js';
+import { about, company, gallery, hero, quote, services } from '../content.js';
 
 // Hide an image that fails to load so the gradient behind it shows instead.
 const hideOnError = (e) => {
@@ -28,16 +28,6 @@ export function Hero() {
         <p className="hero__caption">
           <Icon name="pin" size={16} /> {hero.caption}
         </p>
-      </div>
-      <div className="container">
-        <ul className="stats">
-          {stats.map((s) => (
-            <li key={s.value}>
-              <strong>{s.value}</strong>
-              <span>{s.label}</span>
-            </li>
-          ))}
-        </ul>
       </div>
     </section>
   );

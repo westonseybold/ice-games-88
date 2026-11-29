@@ -30,12 +30,6 @@ export const hero = {
   caption: 'Sky Lake Adventures · Sheridan, Indiana',
 };
 
-export const stats = [
-  { value: '15+ years', label: 'in business' },
-  { value: 'Custom layouts', label: 'in any size' },
-  { value: 'Seasonal rentals', label: 'and lease-to-own' },
-];
-
 export const services = {
   title: 'From site plan to opening day.',
   intro:
