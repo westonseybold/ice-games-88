@@ -683,13 +683,10 @@ p {
   }
 }
 
-/* Logo sits on a light chip so its navy lettering reads on the dark header. */
+/* logo-light.webp is the logo with its dark navy lettering lightened for dark backgrounds. */
 .brand__logo {
   height: 48px;
   width: auto;
-  padding: 3px 10px;
-  border-radius: 10px;
-  background: rgba(255, 255, 255, 0.92);
 }
 .footer .brand__logo {
   height: 56px;

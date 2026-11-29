@@ -21,7 +21,7 @@ npm run preview   # serve the built site locally
 
 ### Photos and logo
 
-Images live in `public/images/` (taken from the original example site): `logo.webp`, `sky-lake.webp` (hero and gallery), `portage.webp`, and `kokomo.webp`. To swap a photo, replace the file or point `src/content.js` at a new one. The favicon (`public/favicon.png`) is cropped from the logo.
+Images live in `public/images/` (taken from the original example site): `logo.webp` (original), `logo-light.webp` (lightened lettering, used on the dark header and footer), `sky-lake.webp` (hero and gallery), `portage.webp`, and `kokomo.webp`. To swap a photo, replace the file or point `src/content.js` at a new one. The favicon (`public/favicon.png`) is cropped from the logo.
 
 ### Quote form
 
