@@ -242,12 +242,7 @@ export function Footer() {
     <footer className="footer">
       <div className="container footer__inner">
         <div className="brand">
-          <span className="brand__mark">
-            <Icon name="snowflake" size={20} />
-          </span>
-          <span className="brand__name">
-            ICE GAMES <span>88</span>
-          </span>
+          <img className="brand__logo" src="/images/logo.webp" alt="Ice Games 88" width="360" height="199" />
         </div>
         <div className="footer__links">
           <a href={`mailto:${company.email}`}>{company.email}</a>

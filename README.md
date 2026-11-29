@@ -19,17 +19,9 @@ npm run preview   # serve the built site locally
 - Styles are in `src/styles.css` (colors are CSS variables at the top).
 - Sections live in `src/components/`.
 
-### Photos (needed before launch)
+### Photos and logo
 
-The site expects these files in `public/images/`:
-
-| File | Used for |
-| --- | --- |
-| `sky-lake.webp` | Hero background and first gallery tile (Sky Lake Adventures, Sheridan) |
-| `portage.webp` | Gallery: Fire on Ice, Portage |
-| `kokomo.webp` | Gallery: The Frozen Sandlot, Kokomo |
-
-Until they are added, a blue gradient shows in their place. Any `.jpg` or `.png` works too; just update the paths in `src/content.js`.
+Images live in `public/images/` (taken from the original example site): `logo.webp`, `sky-lake.webp` (hero and gallery), `portage.webp`, and `kokomo.webp`. To swap a photo, replace the file or point `src/content.js` at a new one. The favicon (`public/favicon.png`) is cropped from the logo.
 
 ### Quote form
 

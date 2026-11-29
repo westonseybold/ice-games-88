@@ -21,12 +21,7 @@ export default function Header() {
     <header className={`header ${scrolled ? 'header--solid' : ''}`}>
       <div className="container header__inner">
         <a href="#top" className="brand" onClick={() => setOpen(false)}>
-          <span className="brand__mark">
-            <Icon name="snowflake" size={22} />
-          </span>
-          <span className="brand__name">
-            ICE GAMES <span>88</span>
-          </span>
+          <img className="brand__logo" src="/images/logo.webp" alt="Ice Games 88" width="360" height="199" />
         </a>
 
         <button
