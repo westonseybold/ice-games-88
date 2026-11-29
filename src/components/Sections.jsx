@@ -118,6 +118,17 @@ export function About() {
 // The form has no backend yet: on submit it opens the visitor's email app
 // with the details filled in. Swap for a form service (Formspree, Cloudflare
 // Pages Function, etc.) if you want submissions without an email client.
+const US_STATES = [
+  'Alabama', 'Alaska', 'Arizona', 'Arkansas', 'California', 'Colorado', 'Connecticut',
+  'Delaware', 'District of Columbia', 'Florida', 'Georgia', 'Hawaii', 'Idaho', 'Illinois',
+  'Indiana', 'Iowa', 'Kansas', 'Kentucky', 'Louisiana', 'Maine', 'Maryland', 'Massachusetts',
+  'Michigan', 'Minnesota', 'Mississippi', 'Missouri', 'Montana', 'Nebraska', 'Nevada',
+  'New Hampshire', 'New Jersey', 'New Mexico', 'New York', 'North Carolina', 'North Dakota',
+  'Ohio', 'Oklahoma', 'Oregon', 'Pennsylvania', 'Rhode Island', 'South Carolina',
+  'South Dakota', 'Tennessee', 'Texas', 'Utah', 'Vermont', 'Virginia', 'Washington',
+  'West Virginia', 'Wisconsin', 'Wyoming',
+];
+
 export function Quote() {
   const [form, setForm] = useState({
     firstName: '',
@@ -191,7 +202,7 @@ export function Quote() {
             </label>
             <label>
               Phone
-              <input type="tel" value={form.phone} onChange={set('phone')} autoComplete="tel" />
+              <input required type="tel" value={form.phone} onChange={set('phone')} autoComplete="tel" />
             </label>
           </div>
           <div className="form__row">
@@ -201,19 +212,31 @@ export function Quote() {
             </label>
             <label>
               State
-              <input required value={form.state} onChange={set('state')} autoComplete="address-level1" />
+              <select required value={form.state} onChange={set('state')} autoComplete="address-level1">
+                <option value="" disabled>
+                  Select a state
+                </option>
+                {US_STATES.map((st) => (
+                  <option key={st} value={st}>
+                    {st}
+                  </option>
+                ))}
+              </select>
             </label>
           </div>
           <label>
             Space details
             <input
+              required
               placeholder="Size of the area, surface, indoor or outdoor"
               value={form.space}
               onChange={set('space')}
             />
           </label>
           <label>
-            Additional information
+            <span>
+              Additional information <span className="form__optional">(optional)</span>
+            </span>
             <textarea rows="3" value={form.message} onChange={set('message')} />
           </label>
           <button type="submit" className="btn btn--primary btn--block">
