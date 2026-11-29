@@ -22,7 +22,7 @@ export const nav = [
 export const hero = {
   eyebrow: 'Portable real-ice rinks',
   title: 'Bring real ice to your town.',
-  text: 'Custom rink layouts in any size for cities, parks, and adventure venues.',
+  text: 'Custom rink layouts in any size for any location.',
   cta: { label: 'Plan your rink', href: '#quote' },
   secondary: { label: 'See our rinks', href: '#rinks' },
   image: '/images/sky-lake.webp',
