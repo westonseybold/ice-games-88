@@ -93,7 +93,7 @@ export const about = {
     caption: 'Wayne and Kim Seybold, 1988 Calgary Winter Olympics',
   },
   // PLACEHOLDER: short highlights, confirm or edit.
-  highlights: ['1988 U.S. Olympic pairs skater', 'Based in Marion, Indiana', 'Cities, parks, and private venues'],
+  highlights: ['1988 U.S. Olympic pairs skater', 'Based in Marion, Indiana'],
 };
 
 export const quote = {
