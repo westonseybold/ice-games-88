@@ -141,24 +141,29 @@ export function Quote() {
     message: '',
   });
   const set = (k) => (e) => setForm({ ...form, [k]: e.target.value });
+  // 'idle' | 'sending' | 'sent' | 'error'
+  const [status, setStatus] = useState('idle');
+  const [error, setError] = useState('');
+  const [honeypot, setHoneypot] = useState('');
+  const [startedAt] = useState(() => Date.now());
 
-  const submit = (e) => {
+  const submit = async (e) => {
     e.preventDefault();
-    const name = `${form.firstName} ${form.lastName}`.trim();
-    const body = [
-      `Name: ${name}`,
-      `Email: ${form.email}`,
-      `Phone: ${form.phone}`,
-      `Location: ${form.city}, ${form.state}`,
-      `Space details: ${form.space}`,
-      '',
-      'Additional information:',
-      form.message,
-    ].join('\n');
-    const subject = `Rink quote request from ${name || 'website'}`;
-    window.location.href = `mailto:${company.email}?subject=${encodeURIComponent(
-      subject
-    )}&body=${encodeURIComponent(body)}`;
+    setStatus('sending');
+    setError('');
+    try {
+      const res = await fetch('/api/quote', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ ...form, website: honeypot, startedAt }),
+      });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok || !data.ok) throw new Error(data.error || '');
+      setStatus('sent');
+    } catch (err) {
+      setError(err.message || 'Sorry, your request could not be sent.');
+      setStatus('error');
+    }
   };
 
   return (
@@ -184,7 +189,21 @@ export function Quote() {
           </ul>
         </div>
 
+        {status === 'sent' ? (
+          <div className="form form--sent" role="status">
+            <h3>Thanks, {form.firstName}!</h3>
+            <p>
+              Your quote request is on its way. We'll get back to you at {form.email} soon. Need us sooner? Call{' '}
+              <a href={company.phoneHref}>{company.phone}</a>.
+            </p>
+          </div>
+        ) : (
         <form className="form" onSubmit={submit}>
+          {/* Hidden from people; bots that fill it in are ignored. */}
+          <label className="form__hp" aria-hidden="true">
+            Website
+            <input tabIndex={-1} autoComplete="off" value={honeypot} onChange={(e) => setHoneypot(e.target.value)} />
+          </label>
           <div className="form__row">
             <label>
               First name
@@ -242,11 +261,19 @@ export function Quote() {
               <textarea rows="3" value={form.message} onChange={set('message')} />
             </label>
           </div>
-          <button type="submit" className="btn btn--primary btn--block">
-            Send quote request
+          <button type="submit" className="btn btn--primary btn--block" disabled={status === 'sending'}>
+            {status === 'sending' ? 'Sending…' : 'Send quote request'}
           </button>
-          <p className="form__note">This opens your email app with your details filled in.</p>
+          {status === 'error' ? (
+            <p className="form__note form__note--error" role="alert">
+              {error} You can also email <a href={`mailto:${company.email}`}>{company.email}</a> or call{' '}
+              <a href={company.phoneHref}>{company.phone}</a>.
+            </p>
+          ) : (
+            <p className="form__note">We'll get back to you by email or phone.</p>
+          )}
         </form>
+        )}
       </div>
     </section>
   );

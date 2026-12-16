@@ -690,3 +690,37 @@ p {
     object-position: 60% 70%;
   }
 }
+/* Honeypot field: kept off screen so people never see or tab to it. */
+.form__hp {
+  position: absolute !important;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+.form {
+  position: relative;
+}
+.form .btn:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+.form__note--error {
+  color: #b42318;
+}
+.form__note a {
+  color: inherit;
+  text-decoration: underline;
+}
+.form--sent {
+  align-content: center;
+  min-height: 260px;
+  text-align: center;
+}
+.form--sent h3 {
+  margin: 0 0 8px;
+}
+.form--sent p {
+  margin: 0;
+  color: var(--muted);
+}
