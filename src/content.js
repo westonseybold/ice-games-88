@@ -7,7 +7,7 @@ export const company = {
   shortName: 'Ice Games',
   legalName: 'Ice Games 88 LLC',
   location: 'Marion, Indiana',
-  email: 'Contact@icegames88.org',
+  email: 'contact@icegames88.org',
   phone: '(765) 227-0551',
   phoneHref: 'tel:+17652270551',
 };
