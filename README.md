@@ -29,8 +29,10 @@ Submitting the form sends a formatted email (HTML and plain text) through the Wo
 
 One-time Cloudflare setup (free on the Workers Free plan):
 
-1. Email Routing on icegames88.org is enabled, the inbox you read is a verified destination address, and `contact@icegames88.org` forwards to it.
-2. In the Worker's **Settings → Variables and Secrets**, add a secret named `QUOTE_TO` set to that verified inbox. On the free plan Cloudflare only sends to verified destination addresses, so the email goes straight to that inbox rather than through `contact@`.
+1. Enable Email Routing on icegames88.org.
+2. Add `johnwseybold@gmail.com` as a destination address and click the link in Cloudflare's verification email. On the free plan Cloudflare only sends to verified destination addresses.
+
+Quote emails go straight to `QUOTE_TO` in `wrangler.jsonc` (`johnwseybold@gmail.com`). To change it, edit that value and verify the new address the same way.
 
 `npm run dev` serves the site only, so the form shows an error there. To test the form locally, run `npx wrangler dev`, which simulates the email and saves it under `.wrangler/tmp/email/`.
 ## Deploying to Cloudflare Pages
