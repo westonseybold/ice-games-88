@@ -678,6 +678,15 @@ p {
   height: 56px;
 }
 
+/* On large screens the bottom-aligned hero text sat far down the page.
+   Center it in the space below the header instead. */
+@media (min-width: 1024px) {
+  .hero {
+    justify-content: center;
+    padding-bottom: calc(var(--header-h) + 24px);
+  }
+}
+
 /* On phones the full-screen hero left a large empty band of night sky above
    the text. Size it to its content and frame the lit rink instead. */
 @media (max-width: 640px) {
