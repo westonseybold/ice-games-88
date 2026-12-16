@@ -1,14 +1,24 @@
-// Config for deploying with Cloudflare Workers Builds (static assets only, no server code).
-// Cloudflare runs `npx wrangler deploy`, which installs, builds, and uploads dist/.
+// Config for deploying with Cloudflare Workers Builds.
+// Cloudflare runs `npx wrangler deploy`, which installs, builds, and uploads dist/
+// plus the Worker in worker/index.js (it handles the quote form's POST /api/quote).
 {
   "name": "ice-games-88",
-  "compatibility_date": "2025-11-01",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-12-01",
   // Install and build before every deploy, so it works even if the dashboard has no build command.
   "build": {
     "command": "npm ci && npm run build"
   },
   "assets": {
     "directory": "./dist",
-    "not_found_handling": "single-page-application"
-  }
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    // Send /api requests to the Worker instead of the static site.
+    "run_worker_first": ["/api/*"]
+  },
+  // Cloudflare Email Service. Quote emails go to QUOTE_TO, which must be a verified
+  // destination address in Email Routing (free on the Workers Free plan).
+  "send_email": [{ "name": "EMAIL" }],
+  "vars": { "QUOTE_TO": "johnwseybold@gmail.com" },
+  "observability": { "enabled": true }
 }

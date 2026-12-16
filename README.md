@@ -25,8 +25,16 @@ Images live in `public/images/` (taken from the original example site): `logo.we
 
 ### Quote form
 
-The form has no backend. Submitting it opens the visitor's email app with a message to `contact@icegames88.org` already filled in. To receive submissions directly instead, swap in a form service such as Formspree or a Cloudflare Pages Function.
+Submitting the form sends a formatted email (HTML and plain text) through the Worker in `worker/index.js` (`POST /api/quote`), using Cloudflare Email Service via the `EMAIL` binding in `wrangler.jsonc`. The email comes from `quotes@icegames88.org`, and its reply-to is the visitor, so replying answers them directly. A hidden honeypot field and a minimum fill time filter out simple bots.
 
+One-time Cloudflare setup (free on the Workers Free plan):
+
+1. Enable Email Routing on icegames88.org.
+2. Add `johnwseybold@gmail.com` as a destination address and click the link in Cloudflare's verification email. On the free plan Cloudflare only sends to verified destination addresses.
+
+Quote emails go straight to `QUOTE_TO` in `wrangler.jsonc` (`johnwseybold@gmail.com`). To change it, edit that value and verify the new address the same way.
+
+`npm run dev` serves the site only, so the form shows an error there. To test the form locally, run `npx wrangler dev`, which simulates the email and saves it under `.wrangler/tmp/email/`.
 ## Deploying to Cloudflare Pages
 
 1. Push this repo to GitHub (already done if you are reading this there).
