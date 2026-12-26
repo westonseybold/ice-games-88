@@ -6,7 +6,7 @@ const SITE_NAME = 'Ice Games 88';
 const FROM_ADDRESS = 'quotes@icegames88.org';
 // Where quote requests go (QUOTE_TO in wrangler.jsonc). On the Workers Free plan,
 // Cloudflare only sends to verified destination addresses in Email Routing.
-const DEFAULT_TO = 'johnwseybold@gmail.com';
+const DEFAULT_TO = 'contact@icegames88.com';
 // Reject forms filled in faster than a person could type them.
 const MIN_FILL_MS = 3000;
 
