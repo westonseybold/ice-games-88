@@ -19,6 +19,6 @@
   // Cloudflare Email Service. Quote emails go to QUOTE_TO, which must be a verified
   // destination address in Email Routing (free on the Workers Free plan).
   "send_email": [{ "name": "EMAIL" }],
-  "vars": { "QUOTE_TO": "johnwseybold@gmail.com" },
+  "vars": { "QUOTE_TO": "contact@icegames88.com" },
   "observability": { "enabled": true }
 }
